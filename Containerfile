@@ -1,6 +1,6 @@
 FROM docker.io/node:26.13.1 AS base
 # renovate: datasource=npm packageName=corepack
-ARG COREPACK_VERSION=0.36.0
+ARG COREPACK_VERSION=0.37.0
 RUN npm install -g corepack@${COREPACK_VERSION} \
     && corepack enable
 WORKDIR /app
