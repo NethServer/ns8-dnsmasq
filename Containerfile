@@ -1,4 +1,4 @@
-FROM docker.io/node:26.15.0 AS base
+FROM docker.io/node:26.15.1 AS base
 # renovate: datasource=npm packageName=corepack
 ARG COREPACK_VERSION=0.37.0
 RUN npm install -g corepack@${COREPACK_VERSION} \
